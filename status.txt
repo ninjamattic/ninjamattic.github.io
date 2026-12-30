@@ -1,0 +1,11 @@
+job: 20261230-143406-macbook-ninjamattic-github-io-add-a-cont
+repo: ninjamattic.github.io
+branch: macbook/20261230-143406-macbook-ninjamattic-github-io-add-a-cont
+state: running
+detail: grok started
+mode: bypassPermissions
+started: 2026-12-30 14:37:19 
+updated: 2026-12-30 14:37:20 
+host: Weaver
+worktree: /Users/matt/build-jobs/macbook-work/20261230-143406-macbook-ninjamattic-github-io-add-a-cont
+log (on Weaver mini): /Users/matt/build-jobs/20261230-143406-macbook-ninjamattic-github-io-add-a-cont.log
