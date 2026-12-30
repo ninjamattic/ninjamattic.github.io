@@ -1,8 +1,0 @@
-{
-  "git": {
-    "deploymentEnabled": {
-      "imac/*": false,
-      "macbook/*": false
-    }
-  }
-}
